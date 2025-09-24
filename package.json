@@ -1,0 +1,64 @@
+{
+	"name": "reactjs-boilerplate",
+	"version": "1.0.0",
+	"description": "React js boilerplate",
+	"main": "src/index.js",
+	"type": "module",
+	"scripts": {
+		"start": "vite",
+		"build": "npm run types:check && vite build",
+		"preview": "vite preview",
+		"clean": "rimraf build dev-dist",
+		"lint:check": "eslint --cache",
+		"lint:fix": "eslint --cache --fix",
+		"prettier:check": "prettier -c \"./**/*.{html,ts,tsx,json,md,prettierrc}\"",
+		"prettier:fix": "prettier -w \"./**/*.{html,ts,tsx,json,md,prettierrc}\"",
+		"types:check": "tsc --noEmit",
+		"check": "npm run lint:check && npm run prettier:check && npm run types:check",
+		"fix": "npm run lint:fix && npm run prettier:fix && npm run types:check"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/kennarddh/reactjs-boilerplate.git"
+	},
+	"author": "kennarddh",
+	"license": "MIT",
+	"bugs": {
+		"url": "https://github.com/kennarddh/reactjs-boilerplate/issues"
+	},
+	"homepage": "https://github.com/kennarddh/reactjs-boilerplate#readme",
+	"devDependencies": {
+		"@eslint/js": "^9.36.0",
+		"@styled/typescript-styled-plugin": "^1.0.1",
+		"@trivago/prettier-plugin-sort-imports": "^5.2.2",
+		"@types/eslint": "^9.6.1",
+		"@types/eslint-plugin-jsx-a11y": "^6.10.0",
+		"@types/node": "^24.5.2",
+		"@types/react": "^19.1.13",
+		"@types/react-dom": "^19.1.9",
+		"@typescript-eslint/utils": "^8.44.1",
+		"@vitejs/plugin-react": "^5.0.3",
+		"eslint": "^9.36.0",
+		"eslint-config-prettier": "^10.1.8",
+		"eslint-import-resolver-typescript": "^4.4.4",
+		"eslint-plugin-import-x": "^4.16.1",
+		"eslint-plugin-jsx-a11y": "^6.10.2",
+		"eslint-plugin-prettier": "^5.5.4",
+		"eslint-plugin-react": "^7.37.5",
+		"eslint-plugin-react-hooks": "^5.2.0",
+		"globals": "^16.4.0",
+		"jiti": "^2.6.0",
+		"prettier": "^3.6.2",
+		"rimraf": "^6.0.1",
+		"typescript": "^5.9.2",
+		"typescript-eslint": "^8.44.1",
+		"vite": "^7.1.7",
+		"vite-plugin-checker": "^0.10.3",
+		"vite-plugin-svgr": "^4.5.0"
+	},
+	"dependencies": {
+		"react": "^19.1.1",
+		"react-dom": "^19.1.1",
+		"styled-components": "^6.1.19"
+	}
+}
